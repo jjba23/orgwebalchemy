@@ -13,6 +13,16 @@ Nothing yet.
 
 *[Released]*
 
+** v1.3.8 (2026-11-29)
+
+A pin release: the channel moves to its v2.0.2 revision, which
+carries guile-dokgen 0.23.2 and the rest of the collection at the
+same commit.  Nothing in this project's own code changes.
+
+*** Changed
+
+- The pinned Guix channel is jointhefreeworld v2.0.2.
+
 ** v1.3.7 (2026-11-26)
 
 The pinned channel carries the dokgen that folds each definition's source
