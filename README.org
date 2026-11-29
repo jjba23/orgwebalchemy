@@ -7,7 +7,7 @@
 #+description: A Guile Scheme library that parses Org-mode with a PEG grammar and renders clean HTML, Markdown, or SXML.
 #+keywords: Org-mode, Guile Scheme, PEG, HTML, Markdown, static site generator, free software
 
-[[https://jointhefreeworld.org/ggg/dist/scheme-guile.svg]] [[https://jointhefreeworld.org/ggg/dist/gnu-guix.svg]] [[https://jointhefreeworld.org/ggg/dist/license-mit.svg]] [[https://github.com/jjba23/orgwebalchemy/actions/workflows/ci.yml/badge.svg][CI]]
+[[./badges/scheme-guile.svg]] [[https://github.com/jjba23/orgwebalchemy/actions/workflows/ci.yml/badge.svg][CI]] [[./badges/gnu-guix.svg]] [[./badges/license-mit.svg]]
 
 #+attr_html: :width 160 :alt OrgWebAlchemy logo
 [[file:logo.svg]]
