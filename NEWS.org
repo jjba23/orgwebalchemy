@@ -13,6 +13,15 @@ Nothing yet.
 
 *[Released]*
 
+** v1.3.9 (2026-11-30)
+
+A badge release: the copies under `badges/` come from ggg 2.4.0, whose main
+set is crystal glass.  Nothing in this project's own code changes.
+
+*** Changed
+
+- The badges wear ggg 2.4.0: every badge of ggg's main set is now a plate lit from behind, rounded into a capsule and rimmed with a bright hairline.
+
 ** v1.3.8 (2026-11-29)
 
 A pin release: the channel moves to its v2.0.2 revision, which
