@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           orgwebalchemy
-Version:        1.3.10
+Version:        1.3.11
 Release:        0
 Summary:        Org-mode parser and HTML/Markdown renderer for Guile
 License:        MIT
@@ -84,3 +84,5 @@ VERITAS_TEST_TYPE=unit VERITAS_RUN_BENCHMARKS=false guile -L ./src -L ./test -c 
 %{_libdir}/guile/3.0/site-ccache/orgwebalchemy
 
 %changelog
+* Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 1.3.11
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
