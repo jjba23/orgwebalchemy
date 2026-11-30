@@ -13,6 +13,12 @@ Nothing yet.
 
 *[Released]*
 
+** v1.3.11 (2026-11-30)
+
+*** Changed
+
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
+
 ** v1.3.10 (2026-11-30)
 
 *** Changed
@@ -151,9 +157,3 @@ MIT, GitHub, and the two features that turn the AST into an interface.
 
 Releases before this file are recorded by their git tags, and by the packaging
 changelog in =packaging/debian/changelog=.
-** 1.3.11 (2026-11-30)
-
-*** Changed
-
-- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
-
