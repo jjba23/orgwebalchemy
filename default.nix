@@ -17,7 +17,7 @@
 
 stdenv.mkDerivation {
   pname = "guile-orgwebalchemy";
-  version = "1.3.9";
+  version = "1.3.10";
 
   src = ./.;
 

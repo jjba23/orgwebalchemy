@@ -13,6 +13,12 @@ Nothing yet.
 
 *[Released]*
 
+** v1.3.10 (2026-11-30)
+
+*** Changed
+
+- Continuous integration: every pull request now runs the suite on Byggsteg.
+
 ** v1.3.9 (2026-11-30)
 
 A badge release: the copies under `badges/` come from ggg 2.4.0, whose main
