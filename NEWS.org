@@ -13,6 +13,12 @@ Nothing yet.
 
 *[Released]*
 
+** v1.3.14 (2026-12-02)
+
+*** Changed
+
+- The channel is pinned at jointhefreeworld 2.0.10, which carries guile-dokgen 0.23.8: a reference page asks for its manual's index once for the page rather than once per definition.
+
 ** v1.3.13 (2026-12-02)
 
 *** Changed
