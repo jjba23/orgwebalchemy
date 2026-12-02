@@ -13,6 +13,12 @@ Nothing yet.
 
 *[Released]*
 
+** v1.3.13 (2026-12-02)
+
+*** Changed
+
+- Every asset ~dokgen~ writes is copied beside the chapter, so a published API reference no longer 404s on ~dokgen-index.json~ and ~dokgen-mermaid.js~.
+
 ** v1.3.12 (2026-12-02)
 
 *** Changed
