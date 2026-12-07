@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           orgwebalchemy
-Version:        1.3.14
+Version:        1.3.15
 Release:        0
 Summary:        Org-mode parser and HTML/Markdown renderer for Guile
 License:        MIT
@@ -84,6 +84,8 @@ VERITAS_TEST_TYPE=unit VERITAS_RUN_BENCHMARKS=false guile -L ./src -L ./test -c 
 %{_libdir}/guile/3.0/site-ccache/orgwebalchemy
 
 %changelog
+* Mon Dec 07 2026 Josep Bigorra <jjbigorra@gmail.com> - 1.3.15
+- Pin Guix master and the channel that carries jointhefreeworld 2.0.14, and relock the flake inputs.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 1.3.14
 - The channel is pinned at jointhefreeworld 2.0.10, which carries guile-dokgen 0.23.8: a reference page asks for its manual's index once for the page rather than once per definition.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 1.3.13
