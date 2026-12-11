@@ -1,4 +1,4 @@
-#+title: Changelog and News ????
+#+title: Changelog and News 📰
 #+author: Josep Bigorra
 #+email: jjbigorra@gmail.com
 #+options: toc:nil
@@ -127,7 +127,7 @@ the JSON tree changes.
 - `channels.scm` pins Guix master `5cea8de` and the jointhefreeworld revision
   `139880f`, which is where `guile-dokgen` comes from, so the Guix revision and
   the collection are pinned together; `manifest.scm` takes dokgen from there.
-- The three stages ??? grammar, AST, renderers ??? are a mermaid diagram in the
+- The three stages — grammar, AST, renderers — are a mermaid diagram in the
   README and in the Commentary of `(orgwebalchemy peg)`, with its source and SVG
   under `resources/diagrams/` and a `maak diagrams` task that renders them.
 - `(orgwebalchemy peg)`'s Commentary says that the module knows the language and
